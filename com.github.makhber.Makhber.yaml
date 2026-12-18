@@ -115,15 +115,15 @@ modules:
           packagetype: bdist_wheel
           type: pypi
       - type: file
-        url: https://files.pythonhosted.org/packages/f3/d8/2a70fabebb7d84a0a94dca13e8102090042593d34125343f2e9d806e63de/pyqt_builder-1.21.0-py3-none-any.whl
-        sha256: c36aafc1230e278caf1b28271b9964e85397a5092cc51f3c1c090d7c037edc7f
+        url: https://files.pythonhosted.org/packages/8f/7a/8db0e5590c47f79806f3c14cb653bd551fab9088b816eb72ee97a8ab239f/pyqt_builder-1.22.0-py3-none-any.whl
+        sha256: 6262feb2898311555bc742c59f5c29647daa80abd4d669061dc6eb4d3f551903
         x-checker-data:
           name: PyQt_builder
           packagetype: bdist_wheel
           type: pypi
       - type: file
-        url: https://files.pythonhosted.org/packages/e2/d9/6069bdd7be065166ce0b24f386b1f056a97aa39b4d4261fcd91ebe31f308/sip-6.17.3-py3-none-any.whl
-        sha256: 6a29643f93415c21c6175c7fda86034fdc215736bea283eea3dc732eb036efe4
+        url: https://files.pythonhosted.org/packages/01/df/449e77be3d2fca4bd12a8ec3453bdfe6871e7cc63e118762c837cc501ea0/sip-6.17.4-py3-none-any.whl
+        sha256: 10abada6fa19d540e391e89c0368945882fb7b4d0d963bbf09ac22c11dae1357
         x-checker-data:
           name: sip
           packagetype: bdist_wheel
@@ -138,8 +138,8 @@ modules:
         --prefix=${FLATPAK_DEST} "pyqt5-sip" --no-build-isolation
     sources:
       - type: file
-        url: https://files.pythonhosted.org/packages/e0/5d/778b6bb5d65c32e40ab8bd2b40e218108a31e323c5e8c026895da7833444/pyqt5_sip-12.20.1.tar.gz
-        sha256: b94f0c7cf8f6335adb90aab1981756c94e1250854dbcc209271ba8c058c4ddbb
+        url: https://files.pythonhosted.org/packages/be/49/f42cbe1c9c2763ef2c46c89971d72741fe948cb0e77cde01f1eaf2e67782/pyqt5_sip-12.20.2.tar.gz
+        sha256: c62db22bf7ef3a82e196f01276e103523128b3ebbd5c8240811cb4bc4d609aee
         x-checker-data:
           type: pypi
           name: PyQt5-sip
